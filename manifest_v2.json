@@ -1,0 +1,34 @@
+{
+  "item": {
+    "id": "com.leshimeiwei.realdrums",
+    "restype": "quick_app",
+    "name": "真实架子鼓",
+    "description": "写实五鼓三镲，一块表屏就能演奏。底鼓、军鼓和镲片各具音色，轻点即响，支持连续敲击、振动与光效反馈，60–200 BPM 视觉节拍器和媒体音量可调。无需联网，随时练一段自己的节奏。快速密集连击时部分鼓声可能合并；适用于国行 REDMI Watch 6。",
+    "preview": [
+      "media/01.jpg",
+      "media/02.jpg",
+      "media/01_五鼓三镲.jpg",
+      "media/02_视觉节拍.jpg",
+      "media/03_第一小节.jpg"
+    ],
+    "icon": "media/icon-round.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "leshimeiwei",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "0.1.2",
+      "file_name": "downloads/RealDrums_Watch6_0.1.2.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
